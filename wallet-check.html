@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RugTracker – Wallet Check</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">RugTracker</div>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="blacklist.html">Blacklist</a>
+        <a href="methodology.html">Methodology</a>
+        <a href="wallet-check.html">Wallet Check</a>
+    </nav>
+</header>
+
+<section class="wallet-check">
+    <h1>Wallet Risk Check</h1>
+<p style="text-align:center; font-size:0.9rem; color: #555;">
+    ⚠️ This wallet risk analysis is currently a simulation for demonstration purposes.  
+    No live blockchain tracking is performed.  
+    This is not financial advice.
+</p>
+
+    <p>Enter a wallet address to perform a basic risk analysis.</p>
+
+    <input type="text" id="walletInput" placeholder="0x... or Solana address">
+    <button onclick="analyzeWallet()">Analyze Wallet</button>
+
+    <div id="analysisResult"></div>
+    <div id="analysisDetails"></div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 RugTracker – Transparency for Traders</p>
+</footer>
+
+<script src="js/blacklist.js"></script>
+</body>
+</html>

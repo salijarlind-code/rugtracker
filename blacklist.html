@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RugTracker – Blacklist</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header-dark">
+    <div class="logo">RugTracker</div>
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="blacklist.html">Blacklist</a>
+        <a href="methodology.html">Methodology</a>
+    </nav>
+</header>
+
+<section class="blacklist-intro">
+    <h1>Confirmed Rugging Devs</h1>
+    <p>All entries are based on verifiable on-chain activity.</p>
+</section>
+
+<section class="blacklist-table">
+    <table>
+        <thead>
+            <tr>
+                <th>Wallet</th>
+                <th>Coin</th>
+                <th>Chain</th>
+                <th>Rug Date</th>
+                <th>Rug Type</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="blacklist-body">
+            <!-- Daten kommen später aus JSON/JS -->
+            <tr>
+                <td>0x1234...abcd</td>
+                <td>MemeCoin</td>
+                <td>Ethereum</td>
+                <td>2026-01-01</td>
+                <td>Classic Rug</td>
+                <td class="status-red">🔴 Confirmed</td>
+            </tr>
+            <tr>
+                <td>0x5678...efgh</td>
+                <td>ShibaTest</td>
+                <td>Solana</td>
+                <td>2026-01-05</td>
+                <td>Liquidity Drain</td>
+                <td class="status-red">🔴 Confirmed</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<footer class="footer-dark">
+    <p>© 2026 RugTracker – Transparency for Traders</p>
+</footer>
+
+<script src="js/blacklist.js"></script>
+</body>
+</html>

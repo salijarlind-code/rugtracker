@@ -1,0 +1,206 @@
+/* === Global Reset === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* === Body === */
+body {
+    background-color: #f7f9fc;
+    color: #1f2933;
+    line-height: 1.6;
+}
+
+/* === Header === */
+.header {
+    background: #ffffff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #1f2933;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: #2563eb;
+}
+
+/* === Hero Section === */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #4b5563;
+}
+
+.cta {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #2563eb;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cta:hover {
+    background: #1e40af;
+}
+
+/* === Info Section === */
+.info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 60px 40px;
+}
+
+.info-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+}
+
+.info-box h3 {
+    margin-bottom: 12px;
+}
+
+/* === Footer === */
+.footer {
+    text-align: center;
+    padding: 30px;
+    background: #ffffff;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #6b7280;
+}
+/* Dark Header & Footer */
+.header-dark, .footer-dark {
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+.header-dark .nav a, .footer-dark {
+    color: #fff;
+}
+
+/* Blacklist Intro */
+.blacklist-intro {
+    background-color: #333;
+    color: #fff;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Tabelle */
+.blacklist-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    color: #fff;
+}
+
+.blacklist-table th, .blacklist-table td {
+    padding: 0.8rem;
+    border-bottom: 1px solid #555;
+    text-align: left;
+}
+
+.blacklist-table th {
+    background-color: #222;
+}
+
+.status-red {
+    color: #ff4d4d;
+    font-weight: bold;
+}
+/* Methodology Intro */
+.methodology-intro {
+    background-color: #f9f9f9;
+    color: #111;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Methodology Content Boxes */
+.methodology-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.method-box {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    max-width: 300px;
+    flex: 1 1 300px;
+}
+
+.method-box h3 {
+    margin-bottom: 0.8rem;
+    color: #0077cc; /* Blau für Vertrauen */
+}
+/* Wallet Check */
+.wallet-check {
+    text-align: center;
+    padding: 3rem 1rem;
+    background-color: #f4f6f8;
+}
+
+.wallet-check input {
+    width: 300px;
+    max-width: 90%;
+    padding: 0.7rem;
+    margin: 1rem 0;
+    font-size: 1rem;
+}
+
+.wallet-check button {
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#analysisResult {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+#analysisDetails {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: #333;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
